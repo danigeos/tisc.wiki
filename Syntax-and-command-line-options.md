@@ -1,30 +1,17 @@
-  tisc  project  -B<bound_type> -D[xmin/xmax/ymin/ymax] -d<dx>[/<dy>] -e<Kriv>[/<Kdif>] -F[<file>] -h[i|u|p|c] -l -M<lith_type> -N<Nx>[/<Ny>] -o -P[c[geom]] -p<rain>[/<Krain>] -Q<file> -q<param>=<value> -R<random_topo>[/<seed>] -r<e|c|i|m|a><dens> -s<solver> -T<eet> -t<i|f|d|e|v|r><time> -V[<level>]
+> tisc  project  -B<bound_type> -D[xmin/xmax/ymin/ymax] -d<dx>[/<dy>] -e<Kriv>[/<Kdif>] -F[<file>] -h[i|u|p|c] -l -M<lith_type> -N<Nx>[/<Ny>] -o -P[c[geom]] -p<rain>[/<Krain>] -Q<file> -q<param>=<value> -R<random_topo>[/<seed>] -r<e|c|i|m|a><dens> -s<solver> -T<eet> -t<i|f|d|e|v|r><time> -V[<level>]
 
-  Options:
-	'project' is the root name of model files (i.e., if modelname='test'
-		then the parameters file will be 'test.PRM' and the first
-		load 'test1.UNIT'. See their formats below. Make this always
-		as the first parameter.
+Options:
+	'project' is the root name of model files (i.e., if modelname='test' then the parameters file will be 'test.PRM' and the first load 'test1.UNIT'. See their formats below. Make this always as the first parameter.
 	'-B' Sets boundary conditions (see doc/template.PRM file).
 	'-D' Set the model region (domain) [m].
 	'-d' To set dx and dy grid cell dimensions.
-	'-e' To set the constants of fluvial transport capacity [kg/m3] and
-		diffusive transport [m2/a]. -e0 suppresses surface transport
-		calculations.
-	'-F' To continue (resume) a previous run by reading <file>. Default
-		file_name is 'project.all'. If specified, <file> must be a
-		binary file originally written by TISC in 'project.all' after
-		completing a run. Put this option always *after* the project
-		name in the command.
-	'-f' Reformats the parameters file 'project.PRM' according to the
-		present version (based on 'template.PRM').
-	'-h' To show this information file. Append 'p' to print the default
-		parameters file in stdout; 'c' to print a clean version of it.
-		'u' to print an example of load file; 'i' (default) to print
-		this help file.
+	'-e' To set the constants of fluvial transport capacity [kg/m3] and diffusive transport [m2/a]. -e0 suppresses surface transport calculations.
+	'-F' To continue (resume) a previous run by reading <file>. Default file_name is 'project.all'. If specified, <file> must be a binary file originally written by TISC in 'project.all' after completing a run. Put this option always *after* the project name in the command.
+	'-f' Reformats the parameters file 'project.PRM' according to the present version (based on 'template.PRM').
+	'-h' To show this information file. Append 'p' to print the default parameters file in stdout; 'c' to print a clean version of it.
+	'u' to print an example of load file; 'i' (default) to print this help file.
 	'-l' To artificially fill with sediment all lakes except sea.
-	'-M' Sets the plate model: 0 means no isostasy; 1 elastic plate (with
-		-T0 produces local isostasy); 2 for viscoelastic plate.
+	'-M' Sets the plate model: 0 means no isostasy; 1 elastic plate (with -T0 produces local isostasy); 2 for viscoelastic plate.
 	'-N' To set Nx and Ny of gridding. Ny<Nx optimises computation time.
 	'-o' Redirects standard output to file projectname.out.
 	'-P' To produce a postscript graphic display using GMT. Append c to
