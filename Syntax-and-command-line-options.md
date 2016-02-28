@@ -1,9 +1,9 @@
 > tisc  project  -B<bound_type> -D[xmin/xmax/ymin/ymax] -d<dx>[/<dy>] -e<Kriv>[/<Kdif>] -F[<file>] -h[i|u|p|c] -l -M<lith_type> -N<Nx>[/<Ny>] -o -P[c[geom]] -p<rain>[/<Krain>] -Q<file> -q<param>=<value> -R<random_topo>[/<seed>] -r<e|c|i|m|a><dens> -s<solver> -T<eet> -t<i|f|d|e|v|r><time> -V[<level>]
 
 Options:
-	'project' is the root name of model files (i.e., if modelname='test' then the parameters file will be 'test.PRM' and the first load 'test1.UNIT'. See their formats below. Make this always as the first parameter.
-	'-B' Sets boundary conditions (see doc/template.PRM file).
-	'-D' Set the model region (domain) [m].
+*	'project' is the root name of model files (i.e., if modelname='test' then the parameters file will be 'test.PRM' and the first load 'test1.UNIT'. See their formats below. Make this always as the first parameter.
+*	'-B' Sets boundary conditions (see doc/template.PRM file).
+*	'-D' Set the model region (domain) [m].
 	'-d' To set dx and dy grid cell dimensions.
 	'-e' To set the constants of fluvial transport capacity [kg/m3] and diffusive transport [m2/a]. -e0 suppresses surface transport calculations.
 	'-F' To continue (resume) a previous run by reading <file>. Default file_name is 'project.all'. If specified, <file> must be a binary file originally written by TISC in 'project.all' after completing a run. Put this option always *after* the project name in the command.
