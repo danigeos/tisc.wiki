@@ -1,6 +1,7 @@
 Welcome to the TISC wiki!
 
-[https://sites.google.com/site/daniggcc/software/tisc etsfgdg]
+More info on TISC in this website:
+https://sites.google.com/site/daniggcc/software/tisc
 
 TISC is a program written in C under Linux to calculate the 2D (planform) flexure of the  lithosphere, fluvial transport along, and, in particular, to numerically simulate the formation of foreland basins. Please read the 'tisc/doc/tisc.info.txt' file to know more about TISC. TISC is the 3D version of the cross-section (pseudo 2D)  numerical model tAo.
 
