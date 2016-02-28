@@ -13,5 +13,6 @@ Scientific citation:
 
 TISC has been developed in C under Linux, using the finite difference technique.
 
-==See also==
+# See also
+
 *[[How to install]]
