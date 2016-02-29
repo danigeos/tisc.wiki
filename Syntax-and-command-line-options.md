@@ -1,4 +1,4 @@
-tisc  project  -B<bound_type> -D[xmin/xmax/ymin/ymax] -d<dx>[/<dy>] -e<Kriv>[/<Kdif>] -F[<file>] -h[i|u|p|c] -l -M<lith_type> -N<Nx>[/<Ny>] -o -P[c[geom]] -p<rain>[/<Krain>] -Q<file> -q<param>=<value> -R<random_topo>[/<seed>] -r<e|c|i|m|a><dens> -s<solver> -T<eet> -t<i|f|d|e|v|r><time> -V[<level>]  
+> tisc  project  -B<bound_type> -D[xmin/xmax/ymin/ymax] -d<dx>[/<dy>] -e<Kriv>[/<Kdif>] -F[<file>] -h[i|u|p|c] -l -M<lith_type> -N<Nx>[/<Ny>] -o -P[c[geom]] -p<rain>[/<Krain>] -Q<file> -q<param>=<value> -R<random_topo>[/<seed>] -r<e|c|i|m|a><dens> -s<solver> -T<eet> -t<i|f|d|e|v|r><time> -V[<level>]  
 
 
 Options:
