@@ -1,3 +1,11 @@
+  TISC is written in C under Linux.
+  Check the file ./tisc/README for details on compilation.
+  Check the FAQ section below in this document.
+  TISC requires GMT4 to generate graphic output. Also install either
+  graphicsmagick or imagemagick for -Pc option. Other recommended
+  software is: bc, xv (xview), gv (ghostview).
+
+
 * Uncompress and untar the file containing TISC using the unix command
 
 	'gunzip -c tisc.tar.gz | tar -xvf -'
