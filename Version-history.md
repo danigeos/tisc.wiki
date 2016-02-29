@@ -72,6 +72,7 @@
 
   TISC_2014-06-13
     cuthrz accepts now hrz files with up to 120 horizons.
+
   TISC_
     Average erodibility is now calculated for the shallowest meters of bedrock.
     Chi is written in column 8 of *.bas. 
