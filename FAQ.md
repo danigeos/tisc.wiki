@@ -1,4 +1,4 @@
-  Q1. How can I manage to learn to use this code on my own?
+**  Q1. How can I manage to learn to use this code on my own?**
 
   A1. After download, follow instructions in tisc/doc/README file in order  to
 	compile. Then go to tisc/demo and try the examples there to ensure
@@ -10,7 +10,7 @@
 	before contacting the author!
 
 
-  Q2. I have compilation errors, is there a problem in the program?
+**  Q2. I have compilation errors, is there a problem in the program?**
 
   A2. I tested TISC only in some UNIX operative systems such as Linux (Ubuntu),
 	Mac OSX 10, and Solaris (from SUN). Most probably you have a problem
@@ -18,8 +18,8 @@
 	among your colleagues to succeed in the compilation.
 
 
-  Q3. I compiled the program, but I never managed to run it, and  I
-  	always get 'segmentation fault' errors.
+**  Q3. I compiled the program, but I never managed to run it, and  I**
+  	**always get 'segmentation fault' errors.**
 
   A3. This probably means you have some incompatibility between some of the
 	functions called in TISC and the ones available in the libraries of
@@ -28,7 +28,7 @@
 	experience in programing or compiling C programs.
 
 
-  Q4. Can you help me to solve the problems I have to run TISC?
+**  Q4. Can you help me to solve the problems I have to run TISC?**
 
   A4. In general, I try to answer the questions you send by email, but usually
 	i cannot say much more than what you just read in this file. Technical
@@ -40,9 +40,9 @@
 
 
 
-  ON THE DEFINITION OF TECTONIC UNITS:
+**  ON THE DEFINITION OF TECTONIC UNITS:**
 
-  Q5. Is it possible to stop a fault and then reactivate it again?
+**  Q5. Is it possible to stop a fault and then reactivate it again?**
 
   A5. You can stop a fault at a given time by using the time_stop parameter in
 	the *.UNIT file.  To reactivate it, repeate the same fault geometry in
