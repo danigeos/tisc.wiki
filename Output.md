@@ -79,4 +79,19 @@ No. Density Age Volume Surf.  Vel_x Vel_y Shft_x Shft_y erosL
   'project.pfl'	Cross section along path defined in *.PRFL
   'project.ps'	Postscript file produced using GMT software. TISC runs the
 		  shell  script tisc.gmt.job at the end of the run in order to
-		  produce  this postscript. See next section in this document.
+		  produce  this postscript. This postscript produced with GMT 4.0 software (Wessel & Smith, 1995,
+  http://www.soest.hawaii.edu/soest/gmt.html) (using unix scripts:
+  './tisc/script/tisc.*.gmt.job'), with graphics of results of TISC:
+  	  .Topography
+  	  .Lithospheric deflection
+  	  .River drainage network
+  	  .Sediment thickness
+  	  .Uplift rate
+  	  .Cross section
+  The GMT and shell commands generating this image are always searched by TISC
+  in a file named tisc.gmt.job in the user's path. The original is located at
+  tisc/script, so put that directory in your path. If you want to change the
+  graphic output then make a copy of it in your current project directory and
+  TISC will find it first there (if '.' is placed before tisc/script in your
+  path. You can also use a symbolic link to any of the other scripts in the
+  tisc/script directory. Experiment.
