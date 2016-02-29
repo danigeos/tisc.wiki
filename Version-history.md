@@ -1,8 +1,11 @@
   v1.0 (1994) Proto-model or numerical algorithm to calculate thin plate
     elastic and viscoelastic flexure in 3D.
+
   v2.0 (1995) Moving tectonic loads implemented.
+
   v3.0 (1995) Thrust loading, surface processes and sediment deformation
     implemented.
+
   v3.1 (1996,97) Improvement on surface transport accounting for lakes and
     river power law. Arbitrary cross sections of model are now possible.
     Comments allowed in  files interpolated with modes other than 4.
