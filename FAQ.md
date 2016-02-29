@@ -40,9 +40,9 @@
 
 
 
-**  ON THE DEFINITION OF TECTONIC UNITS:**
+**ON THE DEFINITION OF TECTONIC UNITS:**
 
-**  Q5. Is it possible to stop a fault and then reactivate it again?**
+**Q5. Is it possible to stop a fault and then reactivate it again?**
 
   A5. You can stop a fault at a given time by using the time_stop parameter in
 	the *.UNIT file.  To reactivate it, repeate the same fault geometry in
