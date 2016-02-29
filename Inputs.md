@@ -1,5 +1,4 @@
-    Input parameter values are taken from: (a) parameters file 'project.PRM',
-  (b) command line  options, (c) other input files named 'project.*' (with an
+Input parameter values are taken from: (a) parameters file 'project.PRM', (b) command line  options, (c) other input files named 'project.*' (with an
   uppercase  extension), and (d) from the 'project.all' file if -F option is
   used.  (b) values override (a); (c) overrides (a) and (b); (d) overrides (a)
   and (c). Default units are I.S. 
