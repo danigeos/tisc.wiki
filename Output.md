@@ -5,20 +5,20 @@
   boundary condiditions, the flexural restitutive force must equal the total
   load. This can be checked in the screen output at each time step, for example:
 <<--
-T= 9.5000 My
-  2D prof. :  max =     799.8 m     min =    -531.8 m
-  topogr.  :  max= 2179.1 m	min= 0.0 m	vol=1.18e+12 m3
-  load: -2.28e+17 N   restit_force: -9.68e+15 N
-  deflect. :  max= 114.8 m	min= -18800.3 m	vol=-7.25e+12 m3
-  precipit :  max= 0.3 m/yr	min= 0.1 m/yr	integr=5.40e+10 m/yr*m2
-  evaporat.:  max= 0.0 m/yr	min= 0.0 m/yr	integr=0.00e+00 m/yr*m2
-  rain_now : +2.75e+02 m3/s  evap_wat: +0.00e+00 m3/s outp_water: +2.75e+02 m3/s
-  lake 1/3 : 1.68e-04 km3 3.24e+00 km2   10 m  -22,20  1 out @ -23,20 40.5 m3/s
-  river max:    54.72 m3/s     9.46 kg/s @  -26.0,-20.8 km, 0.1 m
-  topo_diff_eros_max=    -1.10 mm/yr    sedim_max:     0.53 mm/yr
-  eros_nosd: +9.44e+15 N     sedim_inc: -2.91e+13 N   outp_seds:   +9.47e+15 N  
-  eros-sed.:  max= 1.62 mm/yr	min= -0.53 mm/yr	difference=1.67e+06 m3/yr
-  sediment vol: 4.09e+03 km3
+`T= 9.5000 My`
+  `2D prof. :  max =     799.8 m     min =    -531.8 m`
+  `topogr.  :  max= 2179.1 m	min= 0.0 m	vol=1.18e+12 m3`
+  `load: -2.28e+17 N   restit_force: -9.68e+15 N`
+  `deflect. :  max= 114.8 m	min= -18800.3 m	vol=-7.25e+12 m3`
+  `precipit :  max= 0.3 m/yr	min= 0.1 m/yr	integr=5.40e+10 m/yr*m2`
+  `evaporat.:  max= 0.0 m/yr	min= 0.0 m/yr	integr=0.00e+00 m/yr*m2`
+  `rain_now : +2.75e+02 m3/s  evap_wat: +0.00e+00 m3/s outp_water: +2.75e+02 m3/s`
+  `lake 1/3 : 1.68e-04 km3 3.24e+00 km2   10 m  -22,20  1 out @ -23,20 40.5 m3/s`
+  `river max:    54.72 m3/s     9.46 kg/s @  -26.0,-20.8 km, 0.1 m`
+  `topo_diff_eros_max=    -1.10 mm/yr    sedim_max:     0.53 mm/yr`
+  `eros_nosd: +9.44e+15 N     sedim_inc: -2.91e+13 N   outp_seds:   +9.47e+15 N  `
+  `eros-sed.:  max= 1.62 mm/yr	min= -0.53 mm/yr	difference=1.67e+06 m3/yr`
+  `sediment vol: 4.09e+03 km3`
 -->>
 
   At the final time step, a list of the generated units is shown including 
