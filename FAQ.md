@@ -54,6 +54,6 @@
 **Q6. My GMT postscript doesn't look right, what's wrong?**
 
  A6. Try adjusting your gmtdefaults in the project directory (check the current settings with "gmtdefaults -L"). 
-        this will fix most issues.
+        This will fix most issues.
 
 
