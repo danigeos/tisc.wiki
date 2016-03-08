@@ -25,7 +25,7 @@
 	functions called in TISC and the ones available in the libraries of
 	your operative  system. You have to edit the code and search for those
 	problems. You will need the help of someone around you who has
-	experience in programing or compiling C programs.
+	experience in programming or compiling C programs.
 
 
 **Q4. Can you help me to solve the problems I have to run TISC?**
@@ -36,7 +36,7 @@
 	interests are in the scientific use of TISC and its application to
 	geological scenarios, I will be pleased to help you
 	with any problem you have during the  development of a model and will
-	be pleased to stablish a scientific colaboration.
+	be pleased to establish a scientific collaboration.
 
 
 
@@ -45,6 +45,15 @@
 **Q5. Is it possible to stop a fault and then reactivate it again?**
 
   A5. You can stop a fault at a given time by using the time_stop parameter in
-	the *.UNIT file.  To reactivate it, repeate the same fault geometry in
+	the *.UNIT file.  To reactivate it, repeat the same fault geometry in
 	another *.UNIT file with the velocity you wish. See doc/template.UNIT
 	to get the possible parameters in every *.UNIT file.
+
+**On the GMT Output**
+
+**Q6. My GMT postscript doesn't look right, what's wrong?**
+
+ A6. Try adjusting your gmtdefaults in the project directory (check the current settings with "gmtdefaults -L"). 
+        this will fix most issues.
+
+
